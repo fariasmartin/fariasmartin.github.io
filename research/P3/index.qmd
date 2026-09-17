@@ -4,7 +4,7 @@ subtitle: "An empirical exploration of the dynamics of firms in the years leadin
 date: 2024-04-04
 author:
   - name: Martin Farias
-    url: https://www.martin-farias.com/
+    url: https://www.martinfarias.es/
     target: _blank
     affiliation: Banco de España
   # - name: Javier Suarez
@@ -18,7 +18,7 @@ status: working-papers
 pub-info:
   links:
     - name: "Download the latest version"
-      url: https://martin-farias.com/research/P3/P3.pdf
+      url: https://martinfarias.es/research/P3/P3.pdf
       icon: fa-solid fa-file-pdf
 pub-status: 
   status: Writing

@@ -23,7 +23,7 @@ This dissertation contributes to the discussion of how different types of imperf
 Topics: The natural science of climate change, climate damages, natural resource economics, directed technical change, good and bad climate policies.
 - [Machine Learning in Finance](https://www.cemfi.es/programs/css/course_previous_years.asp?c=19&y=2023){target="_blank"}, by [Ansgar Walther](https://ansgarwalther.weebly.com/){target="_blank"}.  
 Topics: Supervised and unsupervised machine learning models, reinforcement learning, interpretability and causal inference in machine learning.
-- [Introduction to Experimental Analysis](https://www.martin-farias.com/education/intro-experimental-analysis-arkhangelsky/arkhangelsky-experiments-syllabus.pdf){target="_blank"}, by [Dmitry Arkhangelsky](https://sites.google.com/view/dmitry-arkhangelsky/home){target="_blank"}.  
+- [Introduction to Experimental Analysis](https://www.martinfarias.es/education/intro-experimental-analysis-arkhangelsky/arkhangelsky-experiments-syllabus.pdf){target="_blank"}, by [Dmitry Arkhangelsky](https://sites.google.com/view/dmitry-arkhangelsky/home){target="_blank"}.  
 Topics: Static A/B testing, adaptive experiments, dynamic experiments.
 - [Unstructured Data in Empirical Economics](https://www.cemfi.es/programs/css/course_previous_years.asp?c=14&y=2021){target="_blank"}, by [Stephen Hansen](https://sekhansen.github.io/){target="_blank"}.  
 Topics: The bag-of-words model, latent Dirichlet allocation, word embedding models, large language models, convolutional neural networks.

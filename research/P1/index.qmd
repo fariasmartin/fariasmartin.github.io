@@ -4,7 +4,7 @@ subtitle: "A model to rationalize the coexistence of Banks and Money Market fund
 date: 2024-05-01
 authors:
   - name: Martin Farias
-    url: https://www.martin-farias.com/
+    url: https://www.martinfarias.es/
     affiliation: Banco de España
   - name: Javier Suarez
     url: https://www.cemfi.es/~suarez/
@@ -17,7 +17,7 @@ status: working-papers
 pub-info:
   links:
     - name: "Download the latest version"
-      url: https://martin-farias.com/research/P1/P1.pdf
+      url: https://martinfarias.es/research/P1/P1.pdf
       icon: fa-solid fa-file-pdf
     # - name: Package (unitdid)
     #   url: https://github.com/kazuyanagimoto/unitdid
