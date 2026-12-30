@@ -1,31 +1,10 @@
 [
   {
-    "objectID": "blog/first-post/index.html",
-    "href": "blog/first-post/index.html",
-    "title": "My First Post",
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
     "section": "",
-    "text": "Write your post content here using standard Markdown."
-  },
-  {
-    "objectID": "blog/first-post/index.html#figures",
-    "href": "blog/first-post/index.html#figures",
-    "title": "My First Post",
-    "section": "Figures",
-    "text": "Figures\nTo add a figure, place the image file in this post’s folder and reference it:\n\n\n\nA descriptive caption for the figure.\n\n\nFor a smaller or centered figure, you can control the width:\n\n\n\nCaption here.\n\n\nYou can also give figures a label to cross-reference them in the text (e.g. “as shown in Figure 1”):\n\n\n\n\n\n\nFigure 1: Caption here."
-  },
-  {
-    "objectID": "blog/first-post/index.html#tables",
-    "href": "blog/first-post/index.html#tables",
-    "title": "My First Post",
-    "section": "Tables",
-    "text": "Tables\nStandard Markdown tables:\n\nA caption for the table.\n\n\n\n\n\n\n\nCountry\nGDP growth\nInflation\n\n\n\n\nSpain\n2.5%\n3.1%\n\n\nGermany\n0.2%\n2.8%\n\n\nFrance\n1.1%\n2.4%\n\n\n\nYou can also reference tables with a label (e.g. “as in Table 1”):\n\n\n\nTable 1: Table caption.\n\n\n\n\n\nA\nB\n\n\n\n\n1\n2"
-  },
-  {
-    "objectID": "blog/first-post/index.html#equations",
-    "href": "blog/first-post/index.html#equations",
-    "title": "My First Post",
-    "section": "Equations",
-    "text": "Equations\nInline: \\(y = \\beta_0 + \\beta_1 x\\)\nDisplayed:\n\\[\n\\hat{\\beta} = (X'X)^{-1}X'y\n\\tag{1}\\]\n\nTo write a new post: duplicate the blog/first-post/ folder, rename it (e.g. blog/my-new-post/), and edit index.qmd inside it."
+    "text": "An informal space to share ideas, discuss findings, and reflect on topics I find interesting.\n\n\n    \n    \n                  \n            Nov 30, 2026\n        \n        \n            Crédito privado: una forma de financiación empresarial en auge\n            \n            \n                \n                \n                    Economics\n                \n                \n                \n                    Research\n                \n                \n            \n            \n            Este blog presenta una visión general del mercado del crédito privado en España.\n        \n        \n        \n            \n        \n        \n    \n    \n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -210,10 +189,10 @@
     "text": "Education\n PhD in Economics and Government ∙ CEMFI ∙ 2024\n Master in Economics and Finance ∙ CEMFI ∙ 2020\n Bachelor in Economics ∙ Universidad Nacional de Córdoba ∙ 2017\n\nRead more about my education here →"
   },
   {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
+    "objectID": "blog/credito-privado/index.html",
+    "href": "blog/credito-privado/index.html",
+    "title": "Crédito privado: una forma de financiación empresarial en auge",
     "section": "",
-    "text": "An informal space to share ideas, discuss findings, and reflect on topics I find interesting.\n\n\n    \n    \n                  \n            Feb 27, 2026\n        \n        \n            My First Post\n            \n            \n                \n                \n                    Economics\n                \n                \n                \n                    Research\n                \n                \n            \n            \n            A short description of what this post is about. This text appears in the blog listing.\n        \n        \n        \n            \n        \n        \n    \n    \n\nNo matching items"
+    "text": "Cada vez más empresas españolas obtienen financiación sin pasar por un banco. La consiguen de fondos de inversión especializados en prestar directamente a empresas. Es lo que llamamos «crédito privado». Todavía es un mercado pequeño, pero crece rápido y el Banco de España lo vigila de cerca.\nLos invitamos a visitar la entrada publicada en el blog del Banco de España, donde se analiza el mercado del crédito privado en España y se presentan los principales resultados de la encuesta realizada a fondos de inversión especializados en este tipo de financiación."
   }
 ]

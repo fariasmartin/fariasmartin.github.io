@@ -3,9 +3,9 @@
 # REQUIRED FIELDS
 # -------------------------------------------------------
 
-title: "My First Post"
-date: 2026-02-27
-description: "A short description of what this post is about. This text appears in the blog listing."
+title: "Crédito privado: una forma de financiación empresarial en auge"
+date: 2026-11-30
+description: "Este blog presenta una visión general del mercado del crédito privado en España."
 
 # -------------------------------------------------------
 # OPTIONAL FIELDS
@@ -26,14 +26,19 @@ image: cover.png
 # -------------------------------------------------------
 # PAGE SETTINGS
 # -------------------------------------------------------
-author: "Martin Farias"
+author:
+  - "Martin Farias"
+  - "Gianmarco Ruzzier"
 page-layout: article
 title-block-banner: true
 ---
 
-Write your post content here using standard Markdown.
+Cada vez más empresas españolas obtienen financiación sin pasar por un banco. La consiguen de fondos de inversión especializados en prestar directamente a empresas. Es lo que llamamos «crédito privado». Todavía es un mercado pequeño, pero crece rápido y el Banco de España lo vigila de cerca.
 
-## Figures
+Los invitamos a visitar la [entrada publicada en el blog del Banco de España](https://www.bde.es/wbe/es/noticias-eventos/blog/credito-privado-una-forma-de-financiacion-empresarial-en-auge.html), donde se analiza el mercado del crédito privado en España y se presentan los principales resultados de la encuesta realizada a fondos de inversión especializados en este tipo de financiación. 
+
+
+<!-- ## Figures
 
 To add a figure, place the image file in this post's folder and reference it:
 
@@ -81,4 +86,4 @@ $$ {#eq-ols}
 ---
 
 **To write a new post:** duplicate the `blog/first-post/` folder, rename it
-(e.g. `blog/my-new-post/`), and edit `index.qmd` inside it.
+(e.g. `blog/my-new-post/`), and edit `index.qmd` inside it. -->
