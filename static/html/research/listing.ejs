@@ -32,7 +32,7 @@
                                 with
                                 <% for (const author of coauthors) { %>
                                     <% if (author.url) { %>
-                                        <a href="<%- author.url %>"><%= author.name %></a>
+                                        <a href="<%- author.url %>"<% if (author.target) { %> target="<%- author.target %>"<% } %>><%= author.name %></a>
                                     <% } else { %>
                                         <%= author.name %>
                                     <% } %>

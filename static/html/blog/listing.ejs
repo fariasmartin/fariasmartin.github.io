@@ -11,7 +11,7 @@
                 <% coauthors = post.authors.filter(author => author.name != "Martin Farias") %>
                 <% if (coauthors.length > 0) { %>
                 <p class="blog-coauthors">
-                    with <% coauthors.forEach((author, i) => { %><% if (author.url) { %><a href="<%- author.url %>"><%= author.name %></a><% } else { %><%= author.name %><% } %><% if (coauthors.length == 2 && i == 0) { %> and <% } else if (coauthors.length > 2 && i == coauthors.length - 2) { %>, and <% } else if (coauthors.length > 2 && i < coauthors.length - 2) { %>, <% } %><% }) %>
+                    with <% coauthors.forEach((author, i) => { %><% if (author.url) { %><a href="<%- author.url %>"<% if (author.target) { %> target="<%- author.target %>"<% } %>><%= author.name %></a><% } else { %><%= author.name %><% } %><% if (coauthors.length == 2 && i == 0) { %> and <% } else if (coauthors.length > 2 && i == coauthors.length - 2) { %>, and <% } else if (coauthors.length > 2 && i < coauthors.length - 2) { %>, <% } %><% }) %>
                 </p>
                 <% } %>
             <% } %>
