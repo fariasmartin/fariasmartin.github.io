@@ -255,6 +255,16 @@ gtag('config', 'G-EBZLN545EX', { 'anonymize_ip': true});
 </section>
 
 </main> <!-- /main -->
+<script>
+// Quarto's article byline drops the "target" field from author entries,
+// so open author links in a new tab here.
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.quarto-title-meta-author a').forEach(function (a) {
+    a.setAttribute('target', '_blank');
+    a.setAttribute('rel', 'noopener');
+  });
+});
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

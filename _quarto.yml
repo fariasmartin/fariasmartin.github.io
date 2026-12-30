@@ -57,6 +57,7 @@ website:
 
 format:
   html:
-    theme: 
+    theme:
       - static/html/custom.scss
+    include-after-body: static/html/author-links.html
 
