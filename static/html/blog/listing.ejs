@@ -8,10 +8,10 @@
         <div class="body">
             <p class="title listing-title"><a href="<%- post.path %>"><%= post.title %></a></p>
             <% if (post.authors) { %>
-                <% coauthors = post.authors.filter(author => author.name != "Martin Farias").map(author => author.name) %>
+                <% coauthors = post.authors.filter(author => author.name != "Martin Farias") %>
                 <% if (coauthors.length > 0) { %>
                 <p class="blog-coauthors">
-                    with <%= coauthors.length == 1 ? coauthors[0] : coauthors.length == 2 ? coauthors.join(" and ") : coauthors.slice(0, -1).join(", ") + ", and " + coauthors[coauthors.length - 1] %>
+                    with <% coauthors.forEach((author, i) => { %><% if (author.url) { %><a href="<%- author.url %>"><%= author.name %></a><% } else { %><%= author.name %><% } %><% if (coauthors.length == 2 && i == 0) { %> and <% } else if (coauthors.length > 2 && i == coauthors.length - 2) { %>, and <% } else if (coauthors.length > 2 && i < coauthors.length - 2) { %>, <% } %><% }) %>
                 </p>
                 <% } %>
             <% } %>
