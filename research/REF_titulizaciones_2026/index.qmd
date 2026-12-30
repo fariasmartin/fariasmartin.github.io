@@ -1,0 +1,42 @@
+---
+title: "La evolución reciente del mercado español de titulizaciones: Actividad originadora, transferencia significativa de riesgo e inversores"
+subtitle: "Este artículo presenta una panorámica general de la evolución del mercado de titulizaciones originadas en España."
+date: 2026-12-10
+authors:
+  - name: Martin Farias
+    url: https://www.martinfarias.es/
+    target: _blank
+    affiliation: Banco de España
+  - name: Isidro Verde del Pozo
+    url: 
+    target: _blank
+    affiliation: Banco de España
+  
+# image: img/F5-a-b.png
+status: policy-papers
+pub-info:
+  links:
+    - name: "Revista de Estabilidad Financiera (Banco de España). Número 51. Otoño 2026"
+      url: https://www.bde.es/f/webbe/GAP/Secciones/Publicaciones/InformesBoletinesRevistas/RevistaEstabilidadFinanciera/26/4_REF51_TITULIZACIONES.pdf
+      icon: fa-solid fa-file-pdf
+pub-status: 
+  status: Writing
+  class: warning
+  icon: fa-solid fa-pencil
+#   status: Under review
+#   class: success
+#   icon: fas fa-glasses
+---
+
+## Abstract
+
+Este artículo analiza la evolución reciente del mercado de titulizaciones originadas por los bancos españoles, distinguiendo principalmente entre las operaciones con transferencia significativa de riesgo (SRT) y aquellas en las que no se reconoce dicha transferencia. El saldo vivo agregado de titulizaciones se ha mantenido estable durante los últimos años, aunque la actividad originadora se ha ido concentrando en un número cada vez más reducido de entidades. En paralelo, las titulizaciones con SRT han adquirido una importancia creciente dentro del mercado: pasaron de representar alrededor del 20 % del saldo vivo total en 2020 a superar el 60 % en 2025. Estas titulizaciones reúnen una serie de características que las diferencian del resto: un predominio de las estructuras sintéticas, una concentración de su activo subyacente en los préstamos a empresas y mayores requisitos de capital en sus carteras, pero menores tasas de impago. Esta evidencia sugiere que las entidades utilizan las titulizaciones con SRT principalmente para obtener alivio de capital, más que para transferir exposiciones de peor calidad crediticia. Finalmente, el análisis muestra que, aunque una parte significativa de las titulizaciones tradicionales permanece en manos de los originadores, existe una participación relevante de inversores internacionales y de intermediarios financieros no bancarios, lo que favorece la redistribución del riesgo entre jurisdicciones y sectores institucionales.
+
+## Gráficos y cuadros importantes
+
+![Gráfico 3. Peso de las titulizaciones con transferencia significativa de riesgo (SRT) reconocida sobre el saldo vivo total originado](img/G3.png)
+
+![Gráfico 4. Tipos de titulización y de activos subyacentes: titulizaciones con y sin transferencia significativa de riesgo (SRT) reconocida](img/G4.png)
+
+
+{{< ai blank-just-to-add-ai-dependency-to-this-page >}}
