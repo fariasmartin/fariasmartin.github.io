@@ -26,9 +26,18 @@ image: cover.png
 # -------------------------------------------------------
 # PAGE SETTINGS
 # -------------------------------------------------------
-author:
-  - "Martin Farias"
-  - "Gianmarco Ruzzier"
+authors:
+  - name: Martin Farias
+    url: https://www.martinfarias.es/
+    target: _blank
+    affiliation: Banco de España
+  - name: Esther Cáceres
+    url: 
+    target: _blank
+    affiliation: Banco de España
+  - name: Gianmarco Ruzzier
+    url: https://www.gianmarcoruzzier.com
+    target: _blank
 page-layout: article
 title-block-banner: true
 ---
