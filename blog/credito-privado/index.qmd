@@ -11,9 +11,9 @@ description: "Este blog presenta una visión general del mercado del crédito pr
 # OPTIONAL FIELDS
 # -------------------------------------------------------
 
-categories:
-  - Economics
-  - Research
+# categories:
+#   - Economics
+#   - Research
 
 # Thumbnail shown next to the title in the blog listing.
 # Place the image file in this folder (blog/first-post/) and set its name here.
@@ -31,13 +31,11 @@ authors:
     url: https://www.martinfarias.es/
     target: _blank
     affiliation: Banco de España
-  - name: Esther Cáceres
-    url: 
-    target: _blank
-    affiliation: Banco de España
   - name: Gianmarco Ruzzier
     url: https://www.gianmarcoruzzier.com
     target: _blank
+    affiliation: Banco de España
+
 page-layout: article
 title-block-banner: true
 ---

@@ -7,6 +7,14 @@
         </div>
         <div class="body">
             <p class="title listing-title"><a href="<%- post.path %>"><%= post.title %></a></p>
+            <% if (post.authors) { %>
+                <% coauthors = post.authors.filter(author => author.name != "Martin Farias").map(author => author.name) %>
+                <% if (coauthors.length > 0) { %>
+                <p class="blog-coauthors">
+                    with <%= coauthors.length == 1 ? coauthors[0] : coauthors.length == 2 ? coauthors.join(" and ") : coauthors.slice(0, -1).join(", ") + ", and " + coauthors[coauthors.length - 1] %>
+                </p>
+                <% } %>
+            <% } %>
             <% if (post.categories) { %>
             <div class="post-categories listing-categories">
                 <% for (const category of post.categories) { %>
