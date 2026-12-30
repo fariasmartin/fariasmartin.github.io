@@ -1,7 +1,7 @@
 ```{=html}
 <div class="list research">
     <% for (const item of items) { %>
-        <% if (item.status == "working-papers" || item.status == "policy-papers") { %>        
+        <% if (item.status == "published-papers" || item.status == "policy-papers" || item.status == "working-papers") { %>
             <div class="research-entry" <%= metadataAttrs(item) %>>
                 <div class="body">
                     <p class="title listing-title">
